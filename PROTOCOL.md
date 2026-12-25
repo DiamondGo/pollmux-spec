@@ -481,8 +481,12 @@ that knows when it is between frames.
 3. Heartbeat: no action beyond resetting the watchdog.
 4. End, or clean EOF at a frame boundary → **200**.
 5. A frame that cannot be decoded (length bound exceeded, body ending
-   mid-frame, read error or watchdog) → the server abandons the request
-   without writing a response; the client sees a connection error.
+   mid-frame, read error or watchdog) → the server stops reading and ends
+   the request. Frames decoded before it have been applied; the undecodable
+   one is discarded. The response is unspecified: the server MAY answer any
+   status or drop the connection (see §20.2). A conforming client never
+   sends such a body, and MUST NOT take the response to mean that the bytes
+   after the last complete frame were accepted.
 6. A decoded frame of a type not allowed on the leg (for example Gone, or
    SeqData/Ack on a non-resumable session) → **400**.
 7. Session closed → **410**.
@@ -915,3 +919,12 @@ specification requires. A deployment configuring `poll_buffer_bytes >
 max_send_bytes` would see the reference client exceed `max_send_bytes` on
 those paths; new implementations MUST size upload units by
 `max_send_bytes`.
+
+### 20.2 Undecodable upload leg
+
+When the reference server cannot decode a frame on an upload leg (§12.3
+item 5), it stops reading without choosing a status, and Go's `net/http`
+then answers **200** with an empty body if the connection is still usable.
+A read error or watchdog expiry usually breaks the connection instead, and
+the client sees a connection error. This is why §12.3 leaves the response
+unspecified.
