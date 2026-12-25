@@ -29,6 +29,8 @@ no implementation.
   implementation (client and server).
 - [pollmux-py](https://github.com/DiamondGo/pollmux-py) — Python, in
   development.
+- [pollmux-rs](https://github.com/DiamondGo/pollmux-rs) — Rust, in
+  development.
 
 Applications built on pollmux define their own protocols on top; for example
 [HttpBroker](https://github.com/DiamondGo/HttpBroker) documents its tunnel

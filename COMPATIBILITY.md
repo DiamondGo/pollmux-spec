@@ -10,6 +10,7 @@ L4 resumable.
 |---|---|---|---|---|---|
 | [pollmux](https://github.com/DiamondGo/pollmux) (reference) | Go | v0.2.3+ | 1.0.0 | L0–L4 | L0–L4 |
 | [pollmux-py](https://github.com/DiamondGo/pollmux-py) | Python | 0.1.0.dev0 | 1.0.0 | L0, L1 | — |
+| [pollmux-rs](https://github.com/DiamondGo/pollmux-rs) | Rust | 0.1.0-dev.0 | 1.0.0 | L0, L1 | — |
 
 ## Reference implementation history
 
