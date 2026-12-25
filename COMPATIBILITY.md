@@ -9,7 +9,7 @@ L4 resumable.
 | Implementation | Language | Version | Spec revision | Client levels | Server levels |
 |---|---|---|---|---|---|
 | [pollmux](https://github.com/DiamondGo/pollmux) (reference) | Go | v0.2.3+ | 1.0.0 | L0–L4 | L0–L4 |
-| [pollmux-py](https://github.com/DiamondGo/pollmux-py) | Python | in development | 1.0.0 | L0 planned | — |
+| [pollmux-py](https://github.com/DiamondGo/pollmux-py) | Python | 0.1.0.dev0 | 1.0.0 | L0, L1 | — |
 
 ## Reference implementation history
 
