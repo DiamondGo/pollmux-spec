@@ -1,0 +1,28 @@
+# Compatibility
+
+Conformance levels are defined in [PROTOCOL.md](PROTOCOL.md) §18:
+L0 batch, L1 streamed download, L2 streamed upload and probe, L3 WebSocket,
+L4 resumable.
+
+## Implementations
+
+| Implementation | Language | Version | Spec revision | Client levels | Server levels |
+|---|---|---|---|---|---|
+| [pollmux](https://github.com/DiamondGo/pollmux) (reference) | Go | v0.2.3+ | 1.0.0 | L0–L4 | L0–L4 |
+| [pollmux-py](https://github.com/DiamondGo/pollmux-py) | Python | in development | 1.0.0 | L0 planned | — |
+
+## Reference implementation history
+
+Older reference releases speak `protocol_version: 1` with fewer
+capabilities, and interoperate with newer peers through negotiation.
+
+| Reference version | Capabilities |
+|---|---|
+| v0.1.0 | batch, streamed download |
+| v0.1.2 | + streamed upload |
+| v0.1.3 | + upload probe header |
+| v0.1.4 | + WebSocket |
+| v0.2.0 | + resumable WebSocket and two-way stream |
+| v0.2.3 | + resumable batch directions (`batch_resume`), `poll_interval_ms` |
+
+See [CAPABILITIES.md](CAPABILITIES.md) for the field-level registry.
