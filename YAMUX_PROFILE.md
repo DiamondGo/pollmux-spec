@@ -1,6 +1,6 @@
 # yamux Profile for pollmux
 
-- **Specification revision:** 1.0.0-draft
+- **Specification revision:** 1.0.0
 - **Normative base:** the yamux specification, `spec.md` in
   [hashicorp/yamux](https://github.com/hashicorp/yamux) at tag **v0.1.2**
   (commit `17017e907efcfb40ef55c8e52ca6149d676375c7`):

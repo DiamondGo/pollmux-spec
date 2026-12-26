@@ -1,9 +1,9 @@
 # pollmux Wire Protocol
 
 - **Protocol version:** 1 (`protocol_version: 1`)
-- **Specification revision:** 1.0.0-draft
+- **Specification revision:** 1.0.0
 - **Reference implementation:** [`github.com/DiamondGo/pollmux`](https://github.com/DiamondGo/pollmux) (Go), v0.2.3 and later
-- **Status:** Draft. This document describes the behaviour of the reference implementation; it does not change it.
+- **Status:** Released. This document describes the behaviour of the reference implementation; it does not change it.
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
 "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be

@@ -3,7 +3,7 @@
 All notable changes to the pollmux wire protocol specification.
 Revisions follow [GOVERNANCE.md](GOVERNANCE.md).
 
-## 1.0.0 — unreleased
+## 1.0.0 — 2026-12-25
 
 First written specification. It describes `protocol_version: 1` as
 implemented by the Go reference implementation pollmux v0.2.3, without
