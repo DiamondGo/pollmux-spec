@@ -28,9 +28,14 @@ no implementation.
 - [pollmux](https://github.com/DiamondGo/pollmux) — Go, reference
   implementation (client and server).
 - [pollmux-py](https://github.com/DiamondGo/pollmux-py) — Python, client
-  and server, in development.
+  and server.
 - [pollmux-rs](https://github.com/DiamondGo/pollmux-rs) — Rust, client and
-  server, in development.
+  server.
+- [pollmux-cpp](https://github.com/DiamondGo/pollmux-cpp) — C++20, client
+  and server.
+
+All of them implement every conformance level (L0–L4); see
+[COMPATIBILITY.md](COMPATIBILITY.md) for versions and interop status.
 
 Applications built on pollmux define their own protocols on top; for example
 [HttpBroker](https://github.com/DiamondGo/HttpBroker) documents its tunnel
