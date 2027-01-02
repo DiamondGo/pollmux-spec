@@ -12,6 +12,7 @@ L4 resumable.
 | [pollmux-py](https://github.com/DiamondGo/pollmux-py) | Python | v0.2.0+ | 1.0.0 | L0–L4 | L0–L4 |
 | [pollmux-rs](https://github.com/DiamondGo/pollmux-rs) | Rust | v0.2.3+ | 1.0.0 | L0–L4 | L0–L4 |
 | [pollmux-cpp](https://github.com/DiamondGo/pollmux-cpp) | C++20 | v0.1.0+ | 1.0.0 | L0–L4 | L0–L4 |
+| [pollmux-java](https://github.com/DiamondGo/pollmux-java) | Java 21 | v0.1.0+ | 1.0.0 | L0–L4 | L0–L4 |
 
 Every server listed passes the reference's conformance suite (see
 [README.md](README.md#writing-a-new-implementation)) at the levels it offers,

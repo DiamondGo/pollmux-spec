@@ -33,6 +33,8 @@ no implementation.
   server.
 - [pollmux-cpp](https://github.com/DiamondGo/pollmux-cpp) — C++20, client
   and server.
+- [pollmux-java](https://github.com/DiamondGo/pollmux-java) — Java 21,
+  client and server.
 
 All of them implement every conformance level (L0–L4); see
 [COMPATIBILITY.md](COMPATIBILITY.md) for versions and interop status.
